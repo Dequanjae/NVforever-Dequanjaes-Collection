@@ -1,0 +1,29 @@
+{
+  "seconds": 14,
+  "capture": 9,
+  "position": "-69720,3400,8400",
+  "heading": 0,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_KEYS": "1:pad-Left Stick Up:0.05,2:pad-Y:0.12,3.5:pad-Y:0.12",
+    "NVF_PLAY_TEST_CONSOLE": "7:VM_Status;7.2:close;10:VM_Disable;10.2:close",
+    "NVF_PLAY_TEST_SHOTS": "1:{out}/before.png,2.3:{out}/during.png,5:{out}/after.png,2.15:{out}/reach.png,2.4:{out}/plant.png"
+  },
+  "require": [
+    "VM claims acquired",
+    "vault-start",
+    "traversal-land",
+    "VM actual",
+    "reason=disabled",
+    "VM body animation bound",
+    "VM body animation mode=Vault"
+  ],
+  "forbid": [
+    "unknown gameplay function",
+    "air impulse refused",
+    "shutdown cleanup error",
+    "safety-query-failed"
+  ],
+  "first_person_body": true,
+  "pitch": -45
+}

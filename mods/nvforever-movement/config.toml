@@ -1,0 +1,55 @@
+[ground_friction]
+type = "float"
+default = 6.0
+min = 0.5
+max = 16.0
+description = "Ground friction per second; higher values shorten release coasting."
+
+[stop_speed]
+type = "float"
+default = 100.0
+min = 10.0
+max = 240.0
+description = "Minimum speed used by ground friction, in game units/s."
+
+[ground_acceleration]
+type = "float"
+default = 18.0
+min = 1.0
+max = 40.0
+description = "Ground projection acceleration; higher values accelerate and turn faster."
+
+[air_acceleration]
+type = "float"
+default = 8.0
+min = 0.5
+max = 24.0
+description = "Air strafe acceleration; native jump and gravity remain unchanged."
+
+[air_speed_limit]
+type = "float"
+default = 90.0
+min = 15.0
+max = 180.0
+description = "Maximum velocity projection along the air wish direction, not total speed."
+
+[max_speed]
+type = "float"
+default = 520.0
+min = 240.0
+max = 900.0
+description = "Horizontal momentum cap in game units/s; does not amplify analog input."
+
+[slide_friction]
+type = "float"
+default = 1.2
+min = 0.25
+max = 8.0
+description = "Slide friction per second; higher values slow a slide sooner."
+
+[slide_duration]
+type = "float"
+default = 1.1
+min = 0.2
+max = 2.0
+description = "Maximum slide duration in seconds; release crouch or jump to exit sooner."

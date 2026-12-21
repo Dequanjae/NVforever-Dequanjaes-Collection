@@ -1,0 +1,25 @@
+{
+  "seconds": 8,
+  "capture": 6,
+  "position": "-73000,5000,9000",
+  "heading": 0,
+  "first_person_body": true,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_MOVE": "2:1:0,3.5:0:0,3.6:0:0,3.8:0:0,4.2:0:0,5:0:0,6:0:0",
+    "NVF_PLAY_TEST_CONSOLE": "1:VM_Status;1.2:close;6.5:VM_Status;6.7:close"
+  },
+  "require": [
+    "VM native tuning loaded",
+    "VM claims acquired",
+    "settings="
+  ],
+  "forbid": [
+    "unknown gameplay function",
+    "shutdown cleanup error"
+  ],
+  "pitch": -35,
+  "config": {
+    "ground_friction": 2.0
+  }
+}
