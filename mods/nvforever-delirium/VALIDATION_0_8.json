@@ -1,0 +1,116 @@
+{
+  "version": "0.8.0",
+  "status": "experimental motor-servo build",
+  "component_bytes": 1306117,
+  "sha256": "1876527c7ba635de9252f8f694c4c1f577cc62b9a11008aabbb69c3fbfacacbc",
+  "official_engine": "v0.10.1",
+  "official_commit": "9380034384a0e8ba3191b77e655a24ff7ac1f167",
+  "engine_archive_sha256": "6b6b1ee6ddd7844970b95ab0a629b4feac9df612b783ce7bfb9c342ada2bf1ad",
+  "archive_checksum_verified": true,
+  "test_suite_pass_counts": [
+    19,
+    3,
+    9,
+    1,
+    2,
+    3,
+    6,
+    1,
+    1,
+    0
+  ],
+  "test_executions": 45,
+  "repeat_agent_tests_in_ground_harness": 5,
+  "stock_component_check": true,
+  "custom_dynamics_import": false,
+  "fixtures": {
+    "0.8.0-stock-motors": {
+      "queued_motor_counts": {
+        "00104C80": 17,
+        "00104F08": 17
+      },
+      "phases": {
+        "00104C80": [
+          "Balancing",
+          "Balancing",
+          "Reacting",
+          "Balancing"
+        ],
+        "00104F08": [
+          "Balancing",
+          "Reacting",
+          "Balancing"
+        ]
+      },
+      "game_exit": 0,
+      "missing_markers": [],
+      "phase_errors": [],
+      "wrapper_exit": 139
+    },
+    "0.8.0-stock-normal": {
+      "queued_motor_counts": {
+        "00104C80": 17,
+        "00104F08": 17
+      },
+      "phases": {
+        "00104C80": [
+          "Balancing",
+          "Balancing",
+          "Reacting",
+          "Balancing"
+        ],
+        "00104F08": [
+          "Balancing",
+          "Reacting",
+          "Balancing"
+        ]
+      },
+      "game_exit": 0,
+      "missing_markers": [],
+      "phase_errors": [],
+      "wrapper_exit": 139
+    },
+    "0.8.0-stock-home": {
+      "queued_motor_counts": {
+        "00104C80": 17,
+        "00104F08": 17
+      },
+      "phases": {
+        "00104C80": [
+          "Balancing",
+          "Balancing",
+          "Reacting",
+          "Balancing"
+        ],
+        "00104F08": [
+          "Balancing",
+          "Reacting",
+          "Balancing"
+        ]
+      },
+      "game_exit": 0,
+      "missing_markers": [],
+      "phase_errors": [],
+      "wrapper_exit": 139
+    }
+  },
+  "mode": "actual Delirium desired joint poses retargeted to stock native positional motors; raw Delirium torques/external forces not emitted",
+  "pose_error_limit_rad": 0.25,
+  "native_motor_settings": {
+    "stiffness": 30,
+    "damping": 6,
+    "max_torque_cap": 20
+  },
+  "feedback": "bone-origin velocities from finite differences; not individual measured COM/inertia",
+  "attachment_identity": "stock owned rig token roster shared through supported anim-assets cache",
+  "visual_inspected": "response and post-release frames in stock normal-mod-layer fixture; intact NPCs, modest body/leg response, standing after release",
+  "limits": [
+    "not identical to torque FOLLOW; no measured-inertia angular-response bound",
+    "stock accepted queued targets is not per-joint application acknowledgement",
+    "AI disabled in fixtures; no return fire or continuous corrective-step quality established",
+    "native get-up fallback, no physical crawl/get-up",
+    "compatible shared rig definition and cap four retained",
+    "normal mod-layer/home discovery proven; Amethyst GUI/exporter not fixed or tested"
+  ],
+  "first_probe_note": "0.8.0-stock-two logged bootstrap count=0; later logging/verification strengthened to require positive counts. Do not use that first marker alone as actuation proof."
+}

@@ -1,0 +1,10 @@
+id = "nvforever-delirium"
+name = "Delirium Character Controller — Experimental"
+version = "0.8.0"
+api = "0.4"
+component = "mod.wasm"
+authors = ["Dequanjae", "Hermes Agent"]
+license = "GPL-3.0-only"
+description = "Experimental Delirium desired-pose control through stock NVForever v0.10.1 joint motors. Authored bone-frame calibration; not exact torque FOLLOW. No GTA IV data or native mod DLL."
+function-prefix = "DV_"
+permissions = ["anim.pose", "anim.assets", "physics.rig", "script.functions", "game.read", "events"]

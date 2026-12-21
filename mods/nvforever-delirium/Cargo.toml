@@ -1,0 +1,23 @@
+[package]
+name = "nvforever-delirium"
+version = "0.8.0"
+edition = "2024"
+license = "GPL-3.0-only"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+nvforever-codemod = { path = "vendor/nvforever-codemod", features = ["v04"] }
+delirium = { path = "vendor/delirium/crates/delirium" }
+delirium-data = { path = "vendor/delirium/crates/delirium-data" }
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+
+[workspace]
+exclude = ["vendor/delirium", "vendor/delirium/crates/delirium", "vendor/delirium/crates/delirium-data"]
