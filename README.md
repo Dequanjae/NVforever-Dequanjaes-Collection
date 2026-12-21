@@ -6,7 +6,7 @@ This is a sandboxed Rust/WebAssembly Code Mod, not a DLL or an original FalloutN
 
 ## Install through the NVForever launcher
 
-Once the catalog release is published:
+Add the published source in the launcher:
 
 1. Open the NVForever launcher's **Code Mods → Add Source…**.
 2. Enter **`Dequanjae/FNForever-Delirium`** and confirm the third-party source.
@@ -69,6 +69,6 @@ The combined mod is **GPL-3.0-only**. Preserve the vendored upstream licenses an
 - [YoucefNabil/skyrim-delirium](https://github.com/YoucefNabil/skyrim-delirium): authored-rig integration reference.
 - [cyberquach/betterer-walk-and-run](https://github.com/cyberquach/betterer-walk-and-run): attributed support-reference smoothing adaptation; not full foot IK.
 - [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever): SDK/WIT and stock motor API.
-- [LootJunkieAzza/NVForever-Codemods](https://github.com/LootJunkieAzza/NVForever-Codemods): catalog packaging template; script attribution is retained separately.
+- [LootJunkieAzza/NVForever-Codemods](https://github.com/LootJunkieAzza/NVForever-Codemods): package layout and catalog format reference. Its generator scripts are not redistributed here because their redistribution license was not established.
 
 Not affiliated with Bethesda, Rockstar, NaturalMotion, or the upstream NVForever project. No SubPhoria implementation is redistributed.

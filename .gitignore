@@ -4,3 +4,5 @@ mod.wasm
 .env
 *.log
 __pycache__/
+# Local-only upstream tooling; its redistribution license is unresolved.
+/scripts/
