@@ -1,15 +1,17 @@
 # FNForever-Movement
 
-Independent Quake-style movement, native gamepad jumping/crouch/slide and procedural body poses for **stock NVForever 0.10.1**. A sandboxed Rust/WebAssembly Code Mod — no DLL, no original FalloutNV.exe hooks. The repository is named `FNForever-Movement`; the engine and code-mod ID remain `NVForever` and `nvforever-movement`.
+Independent Quake-style movement, native gamepad jumping/crouch/slide and procedural body poses for **stock NVForever 0.10.1**. A sandboxed Rust/WebAssembly Code Mod — no DLL, no original FalloutNV.exe hooks. This folder is part of **Dequanjae/NVforever-Dequanjaes-Collection**; install it from the collection, not the standalone repository.
 
-Completely separate from [FNForever-Delirium](https://github.com/Dequanjae/FNForever-Delirium). Enable one or both; they do not depend on each other.
+Independent from [FNForever-Delirium](https://github.com/Dequanjae/FNForever-Delirium), but both mods ship together in the collection. Enable one or both; they do not depend on each other.
 
 ## Install through the NVForever launcher
 
 1. Open the launcher's **Code Mods → Add Source…**
-2. Enter **`Dequanjae/FNForever-Movement`** and confirm the third-party source.
+2. Enter **`Dequanjae/NVforever-Dequanjaes-Collection`** and confirm the third-party source.
 3. Select **NVForever Movement**, review its permissions, install and enable it.
-4. If a previous manual `codemods/nvforever-movement` folder exists, move it to a backup outside `codemods` so the browser can own the installation. Do not enable duplicate versions.
+4. If a previous manual `codemods/nvforever-movement` folder exists, move it to a backup outside `codemods` so the launcher can own the installation. Do not enable duplicate versions.
+
+The standalone `FNForever-Movement` repository still exists for existing installs but is not an install source for new installs; the launcher should use the collection.
 
 ## Permissions
 

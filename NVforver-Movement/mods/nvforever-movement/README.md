@@ -1,8 +1,8 @@
-# NVForever Movement 0.3.0 — test build
+# NVForever Movement 0.4.0
 
-Standalone movement for **stock NVForever 0.10.0 / Code Mods API 0.4**. No Delirium component, engine fork, xNVSE DLL or ESP is required.
+Standalone movement for **stock NVForever 0.10.1 / Code Mods API 0.4**. No Delirium component, engine fork, xNVSE DLL or ESP is required.
 
-## Changes in 0.3.0
+## Changes in 0.3.0 (gameplay lineage)
 
 - Eight native Code Mods settings, applied while playing: ground friction, stop speed, ground acceleration, air acceleration, air projection limit, maximum speed, slide friction and slide duration.
 - Original procedural mantle/vault, ledge/climb and slide poses on NVForever's native body skeleton. Mantle and slide have been rendered in first-person-body tests. This is not an imported Mirror's Edge animation set or an exact hand-contact solver.
@@ -10,9 +10,18 @@ Standalone movement for **stock NVForever 0.10.0 / Code Mods API 0.4**. No Delir
 - Stronger default acceleration. Friction changes alter actual movement, not just displayed settings. Raising maximum speed alone does not raise the native straight-running request.
 - Existing native keyboard/gamepad Jump and Sneak controls retained. No dodge, double jump or wallrun.
 
-## Install with Amethyst or Mod Organizer 2
+## Install through the NVForever launcher
 
-1. Disable the older NVForever Movement version to avoid duplicate IDs. Import the **runtime ZIP** as a normal Data mod. Its root contains `NVForever/CodeMods/nvforever-movement/`, not an extra project folder.
+1. Open the launcher's **Code Mods → Add Source…**
+2. Add **`Dequanjae/NVforever-Dequanjaes-Collection`** and confirm the third-party source.
+3. Select **NVForever Movement**, review its permissions, install and enable it.
+4. If a previous manual `codemods/nvforever-movement` folder exists, move it outside `codemods` first so the launcher owns the installation. Do not enable duplicate versions.
+
+The standalone `FNForever-Movement` repository still exists for existing installs but is not an install source for new installs; the launcher should use the collection.
+
+## Install with Amethyst or Mod Organizer 2 (manual/manager)
+
+1. Disable the older NVForever Movement version to avoid duplicate IDs. The runtime ZIP is flat (`codemod.toml`, `mod.wasm`, `README.md`, `LICENSE`, `config.toml`); for a Data-root manager create `NVForever/CodeMods/nvforever-movement/` and copy the ZIP contents into that folder. Do not double-wrap.
 2. Enable the mod in your manager and launch **NVForever**, not FalloutNV.exe or xNVSE, through that profile/deployment.
 3. Open **Settings > Code Mods**, enable **NVForever Movement**, and accept its permissions. Copying the archive does not itself authorize it.
 4. Enable **Settings > Gameplay > Camera > first-person-body** for visible native-body poses (the tested native layout). **Holster your weapon** for mantle arms: the stock renderer hides body arms while weapon/Pip-Boy arms are shown. This mod does not control the separate weapon viewmodel.

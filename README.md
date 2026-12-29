@@ -11,14 +11,15 @@ Each folder is a complete, unmodified copy of its original repository (all track
 
 ## Installing
 
-Both mods install through the NVForever launcher's **Code Mods → Add Source…**.
+Install both mods through the NVForever launcher's **Code Mods → Add Source…** using this repository.
 
-- **Movement:** add `Dequanjae/FNForever-Movement`; it remains an independent source at its original repository.
-- **Delirium:** this repository is the converted `Dequanjae/FNForever-Delirium` repository; its new name is `NVforever-Dequanjaes-Collection`. It has not been published as a combined launcher catalog yet: Add Source expects a repo root containing `mods/<mod-id>/` plus a release-built `codemods-index.json`, while this layout nests each mod under its own folder. A release process could stage the two nested mod directories into a temporary root `mods/` tree and build a combined index without changing this repository layout.
+1. Add **`Dequanjae/NVforever-Dequanjaes-Collection`** and confirm the third-party source.
+2. Select **NVForever Movement** and/or **Delirium Character Controller — Experimental**, review permissions, and install/enable.
+3. If a previous manual `codemods/nvforever-movement` or `codemods/nvforever-delirium` folder exists, move it outside `codemods` first so the launcher owns the install. Do not enable duplicate installations.
 
-Enable either or both; they are independent and do not depend on each other. Do not enable duplicate installations — if a previous manual `codemods/nvforever-delirium` or `codemods/nvforever-movement` folder exists, move it outside `codemods` first so the launcher owns the install.
+The `v0.8.1` release contains both packages and one combined `codemods-index.json`. New installs use this repository. The old standalone repositories are no longer install sources; existing installations may still be pinned to their old source URLs and need to switch to this collection.
 
-**Important:** this collection is a source archive, not yet a verified single Add Source. Renaming the Delirium repository redirects its public URL, but launcher origin validation, embedded asset URLs, and catalog source identifiers may not follow the redirect; verify with an actual install after publishing. The Delirium and Movement releases remain on their repositories, but this collection has not published a combined `codemods-index.json`.
+The mods are independent and do not depend on each other.
 
 ## Building from source
 
@@ -47,7 +48,7 @@ cp target/wasm32-wasip2/release/nvforever_movement.wasm mod.wasm
 - Folder contents verified byte-for-byte identical to the source commits (`diff -r`, no differences).
 - 182 files in `NVforever-Delirium`, 2962 files in `NVforver-Movement` (including vendored dependencies).
 - No nested `.git` directories, no submodules, no symlinks used as mod entries.
-- Launcher catalog/install behavior not tested here; the mods' own docs state their limits (experimental Delirium reactions; limited movement validation, no Windows testing, unverified on the user's Amethyst setup).
+- Combined catalog v0.8.1 is published and verified over HTTP: `repo` is the collection, both mods are listed with collection-owned download URLs, and downloaded package hashes/sizes match. Actual launcher Add Source installation still needs your test. The mods' own docs state their limits (experimental Delirium reactions; limited movement validation, no Windows testing, unverified on the user's Amethyst setup).
 
 ## License and attribution
 
@@ -55,5 +56,5 @@ Both mods are GPL-3.0-only. Keep each folder's `LICENSE`, `THIRD_PARTY_NOTICES` 
 
 ## Repositories
 
-- This repository — the converted `Dequanjae/FNForever-Delirium` repository, renamed to `NVforever-Dequanjaes-Collection`; the Delirium mod lives under `NVforever-Delirium/`. The old `FNForever-Delirium` name has been replaced by this repository.
-- [FNForever-Movement](https://github.com/Dequanjae/FNForever-Movement) — independent source, untouched; the Movement mod lives under `NVforver-Movement/`.
+- This repository — the canonical combined source. It is the converted `Dequanjae/FNForever-Delirium` repository, renamed to `NVforever-Dequanjaes-Collection`; the Delirium mod lives under `NVforever-Delirium/`. The old `FNForever-Delirium` URL redirects, but launcher origin validation may not follow redirects, so use this repository.
+- [FNForever-Movement](https://github.com/Dequanjae/FNForever-Movement) — legacy standalone repository; the Movement mod lives under `NVforver-Movement/`. It is no longer an install source for new installs.

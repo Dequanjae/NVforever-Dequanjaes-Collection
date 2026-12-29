@@ -1,6 +1,6 @@
 # FNForever-Delirium
 
-Experimental Delirium-powered NPC physical hit reactions for **stock NVForever 0.10.1**. The GitHub repository is named `FNForever-Delirium`; the engine and code-mod ID remain `NVForever` and `nvforever-delirium`.
+Experimental Delirium-powered NPC physical hit reactions for **stock NVForever 0.10.1**. This collection is the canonical source; it was converted from `Dequanjae/FNForever-Delirium` and renamed. The engine and code-mod ID remain `NVForever` and `nvforever-delirium`.
 
 This is a sandboxed Rust/WebAssembly Code Mod, not a DLL or an original FalloutNV.exe mod. It uses actual YoucefNabil Delirium Agent/Character code with stock joint-motor targets. It is not a finished Euphoria overhaul.
 
@@ -9,13 +9,13 @@ This is a sandboxed Rust/WebAssembly Code Mod, not a DLL or an original FalloutN
 Add the published source in the launcher:
 
 1. Open the NVForever launcher's **Code Mods → Add Source…**.
-2. Enter **`Dequanjae/FNForever-Delirium`** and confirm the third-party source.
+2. Add **`Dequanjae/NVforever-Dequanjaes-Collection`** and confirm the third-party source.
 3. Select **Delirium Character Controller — Experimental**, review its permissions, and install/enable it.
 4. Launch NVForever and load a disposable test save.
 
 Do not enable duplicate installations. If a previous manual `codemods/nvforever-delirium` installation prevents the browser from installing, close the game and move that folder to a backup location **outside `codemods`** first. Do not delete saves or copy another mod's source receipt.
 
-The catalog is intended to provide a managed installation route. It does **not** establish that the user's existing Amethyst launch/discovery problem is fixed; an actual launcher install and gameplay check are still required.
+The `v0.8.1` catalog points to this collection for both mods. The old `FNForever-Delirium` URL redirects, but launcher origin validation may not follow redirects; use the collection for new installs. The catalog does not establish that the user's existing Amethyst launch/discovery problem is fixed; an actual launcher install and gameplay check are still required.
 
 ## Permissions
 

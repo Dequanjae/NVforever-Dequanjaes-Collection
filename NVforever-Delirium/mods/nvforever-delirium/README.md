@@ -6,9 +6,18 @@
 
 Use only one installation route and disable older versions to avoid duplicate IDs.
 
-### Native Code Mod package (recommended)
+### NVForever launcher (recommended)
 
-Extract `nvforever-delirium-0.8.0-native.zip` into a folder named `nvforever-delirium` under the ACTIVE NVForever home's lowercase `codemods` folder. Final path:
+1. Open the launcher's **Code Mods → Add Source…**
+2. Add **`Dequanjae/NVforever-Dequanjaes-Collection`** and confirm the third-party source.
+3. Select **Delirium Character Controller — Experimental**, review its permissions, install and enable it.
+4. If a previous manual `codemods/nvforever-delirium` folder exists, move it outside `codemods` first so the launcher owns the installation. Do not enable duplicate versions.
+
+The runtime package is `nvforever-delirium-0.8.0.zip` from the collection's v0.8.1 release. The standalone `FNForever-Delirium` URL is not an install source for new installs. The catalog does not establish that existing Amethyst launch/discovery is fixed; test in a disposable save.
+
+### Manual native-home install
+
+Extract the same `nvforever-delirium-0.8.0.zip` into a folder named `nvforever-delirium` under the ACTIVE NVForever home's lowercase `codemods` folder. Final path:
 
 ```text
 <active NVForever home>/
@@ -18,14 +27,14 @@ Extract `nvforever-delirium-0.8.0-native.zip` into a folder named `nvforever-del
         ├── mod.wasm
         ├── README.md
         ├── LICENSE
-        └── LICENSE.md
+        └── LICENSE.md (if present)
 ```
 
-This is NVForever's own home, not the original Fallout New Vegas Data folder. A manager may select a different home from a standalone launch. Review permissions and enable the mod on NVForever's Code Mods page. The native ZIP follows the official NVForever-Codemods root-manifest packaging function. It was not published to a GitHub catalog and cannot be installed through an invented Add Source URL.
+This is NVForever's own home, not the original Fallout New Vegas Data folder. A manager may select a different home from a standalone launch. The ZIP is flat; do not add an extra project folder. Review permissions and enable the mod on NVForever's Code Mods page.
 
-### Data-root manager package
+### Data-root manager install
 
-`nvforever-delirium-0.8.0-experimental.zip` contains `NVForever/CodeMods/nvforever-delirium/`. Normal mod-layer discovery of these exact component bytes was tested without --codemod. The previously inspected Amethyst exporter still needs independent single-link copies: its symlinks/hardlinks are rejected by the loader. No live manager patch or GUI install was performed. The native-home route avoids needing a Data overlay for the direct NVForever launch; its interaction with Amethyst's selected home remains untested.
+The runtime ZIP is flat, not a Data-root wrapper. For a manager/Data-root install, create `NVForever/CodeMods/nvforever-delirium/` and copy the ZIP contents into that folder; do not nest a second `nvforever-delirium`. Normal mod-layer discovery of these exact component bytes was tested without `--codemod`. No live manager GUI install was performed. The launcher route remains preferred because it handles source, checksums and permissions.
 
 ## What the motor port changes
 
@@ -39,7 +48,7 @@ This is NVForever's own home, not the original Fallout New Vegas Data folder. A 
 
 Scans every 0.5 seconds within 2100 game units (30 m), capped at four owned living/loaded/enabled NPCs. Each compatible actor has its own Agent, hit queue, reference, phase and recovery state. An immutable compatible rig definition is still shared; arbitrary skeleton/scale support is not established.
 
-Automatic discovery starts enabled. `DV_Status` prints selected IDs/count; `DV_Auto 0` stops and releases all; `DV_Auto 1` resumes. `DV_Detach` also stops/releases. `DV_Attach` remains a manual diagnostic and stops future automatic scans.
+Automatic discovery starts enabled. `DV_Status` prints selected IDs/count; `DV_Auto 0` stops and releases all; `DV_Detach` also stops/releases. `DV_Attach` remains a manual diagnostic and stops future automatic scans.
 
 ## Observed checks
 
