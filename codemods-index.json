@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-29T02:53:45Z",
+  "homepage": "https://github.com/Dequanjae/NVforever-Dequanjaes-Collection",
+  "mods": [
+    {
+      "after": [],
+      "api": "0.4",
+      "authors": [
+        "Dequanjae",
+        "Hermes Agent"
+      ],
+      "changelog": "",
+      "component": "mod.wasm",
+      "description": "Experimental Delirium desired-pose control through stock NVForever v0.10.1 joint motors. Authored bone-frame calibration; not exact torque FOLLOW. No GTA IV data or native mod DLL.",
+      "download_url": "https://github.com/Dequanjae/NVforever-Dequanjaes-Collection/releases/download/v0.8.1/nvforever-delirium-0.8.0.zip",
+      "function-prefix": "DV_",
+      "id": "nvforever-delirium",
+      "license": "GPL-3.0-only",
+      "limits": {
+        "memory-mb": 32
+      },
+      "name": "Delirium Character Controller — Experimental",
+      "permissions": [
+        "anim.assets",
+        "anim.pose",
+        "events",
+        "game.read",
+        "physics.rig",
+        "script.functions"
+      ],
+      "plugins": [],
+      "requires": [],
+      "sha256": "b24f73fc9901ea4e6940e7f75551f20a19b545df41c4917fc5411704a4b036ed",
+      "size_bytes": 532545,
+      "tag": "v0.8.1",
+      "tier": "gameplay",
+      "version": "0.8.0"
+    },
+    {
+      "after": [],
+      "api": "0.4",
+      "authors": [
+        "NVForever Movement contributors"
+      ],
+      "changelog": "",
+      "component": "mod.wasm",
+      "description": "Bounded hybrid movement and swept traversal using native Jump/Sneak and analog controls. Activates after Code Mods enable/permission acceptance; VM_Disable and VM_Status available.",
+      "download_url": "https://github.com/Dequanjae/NVforever-Dequanjaes-Collection/releases/download/v0.8.1/nvforever-movement-0.4.0.zip",
+      "function-prefix": "VM_",
+      "id": "nvforever-movement",
+      "license": "GPL-3.0-only",
+      "limits": {
+        "memory-mb": 32
+      },
+      "name": "NVForever Movement",
+      "permissions": [
+        "anim.assets",
+        "anim.movement",
+        "anim.pose",
+        "config",
+        "events",
+        "game.read",
+        "game.write",
+        "physics.write",
+        "script.functions"
+      ],
+      "plugins": [],
+      "requires": [],
+      "sha256": "19792504c8a3a7554b432a8bc492793705e450a0e398c36e478dd0032de5087c",
+      "size_bytes": 112878,
+      "tag": "v0.8.1",
+      "tier": "gameplay",
+      "version": "0.4.0"
+    }
+  ],
+  "repo": "Dequanjae/NVforever-Dequanjaes-Collection",
+  "schema_version": 1,
+  "source_id": "nvforever-collection",
+  "name": "NVforever — Dequanjae's Collection"
+}
