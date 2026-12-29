@@ -1,0 +1,10 @@
+id = "nvforever-movement"
+name = "NVForever Movement"
+version = "0.4.0"
+api = "0.4"
+component = "mod.wasm"
+authors = ["NVForever Movement contributors"]
+license = "GPL-3.0-only"
+description = "Bounded hybrid movement and swept traversal using native Jump/Sneak and analog controls. Activates after Code Mods enable/permission acceptance; VM_Disable and VM_Status available."
+permissions = ["config", "anim.pose", "anim.movement", "game.read", "game.write", "physics.write", "events", "script.functions", "anim.assets"]
+function-prefix = "VM_"

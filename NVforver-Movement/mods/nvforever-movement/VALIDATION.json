@@ -1,0 +1,92 @@
+{
+  "version": "0.3.0",
+  "runtime": "stock NVForever 0.10.0 / API 0.4",
+  "mod_wasm_sha256": "743bf020466e43e7131062f8be542a46ecf536758c55ededf465ad4de30a2b60",
+  "native_tests": {
+    "controller": 19,
+    "settings": 1,
+    "animation": 11,
+    "total": 31
+  },
+  "fixtures": {
+    "0.3-package-vault": {
+      "summary": {
+        "exit_code": 0,
+        "screenshot": true,
+        "missing": [],
+        "errors": []
+      },
+      "loaded_via": "normal --mod-layer package discovery",
+      "component_and_config_equal_release": true,
+      "trap_restart_recheck": "passed",
+      "motion_budget_lines": [
+        "\u001b[2m2026-12-19T22:43:05.047383Z\u001b[0m \u001b[32m INFO\u001b[0m \u001b[2mnvforever::codemod_motion\u001b[0m\u001b[2m:\u001b[0m codemod[nvforever-movement] motion: 1309 frames, 140 us a frame on average, peak 3875 us; 1.0 actors a frame on average, up to 1; 140 us per actor and frame; prepare 111 us and finalize 29 us a frame on average"
+      ]
+    },
+    "0.3-package-slide": {
+      "summary": {
+        "exit_code": 0,
+        "screenshot": true,
+        "missing": [],
+        "errors": []
+      },
+      "loaded_via": "normal --mod-layer package discovery",
+      "component_and_config_equal_release": true,
+      "trap_restart_recheck": "passed",
+      "motion_budget_lines": [
+        "\u001b[2m2026-12-19T22:43:23.597618Z\u001b[0m \u001b[32m INFO\u001b[0m \u001b[2mnvforever::codemod_motion\u001b[0m\u001b[2m:\u001b[0m codemod[nvforever-movement] motion: 1012 frames, 126 us a frame on average, peak 1065 us; 1.0 actors a frame on average, up to 1; 126 us per actor and frame; prepare 96 us and finalize 30 us a frame on average"
+      ]
+    },
+    "0.3-package-settings-retry": {
+      "summary": {
+        "exit_code": 0,
+        "screenshot": true,
+        "missing": [],
+        "errors": []
+      },
+      "loaded_via": "normal --mod-layer package discovery",
+      "component_and_config_equal_release": true,
+      "trap_restart_recheck": "passed",
+      "motion_budget_lines": [
+        "\u001b[2m2026-12-19T22:47:33.954268Z\u001b[0m \u001b[32m INFO\u001b[0m \u001b[2mnvforever::codemod_motion\u001b[0m\u001b[2m:\u001b[0m codemod[nvforever-movement] motion: 1012 frames, 129 us a frame on average, peak 3811 us; 1.0 actors a frame on average, up to 1; 129 us per actor and frame; prepare 102 us and finalize 27 us a frame on average"
+      ]
+    }
+  },
+  "earlier_tuning_comparison": {
+    "evidence_scope": "Earlier 0.3.0 component; controller/settings code unchanged by subsequent animation fixes",
+    "friction_2_rest_position": [
+      -73000,
+      5650.025,
+      8637.52
+    ],
+    "friction_12_rest_position": [
+      -73000,
+      5525.065,
+      8621.384
+    ],
+    "paths": [
+      "0.3-friction-2",
+      "0.3-friction-12"
+    ]
+  },
+  "failed_attempts": [
+    {
+      "path": "0.3-package-settings",
+      "result": "Launcher timed out after 90s; engine log records slow rendering plus a motion interrupt and host restart. Not a passing run. Fresh retry completed with live friction edit and no trap/restart.",
+      "guard": "Harness now rejects exact motion tier stopped/started again messages; old bad log rejected and all three final logs accepted."
+    }
+  ],
+  "visual_observations": {
+    "mantle": "Native forearms/hands visible at lower screen edges in during.png; no exact ledge contact claim.",
+    "slide": "Native extended leg/foot visible through selected slide frames; no continuous animation polish claim.",
+    "settings": "Native Code Mods list displays ground_friction=2 after numeric edit, and gameplay plus motion callbacks apply 2."
+  },
+  "limitations": [
+    "Holster weapon for native body arms; separate weapon viewmodel is not controlled",
+    "Synthetic native-gamepad input, not physical hardware",
+    "Manager-ready layout and engine discovery tested, actual manager GUIs untested",
+    "Only selected Goodsprings geometry; no low-ceiling, moving-platform, swimming or long-session fixture",
+    "Procedural poses; exact hand contact and polished continuous animation not established",
+    "Budget warnings and one interrupted slow menu attempt documented; no all-frames-under-budget guarantee"
+  ]
+}

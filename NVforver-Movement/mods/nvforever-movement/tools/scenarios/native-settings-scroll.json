@@ -1,0 +1,22 @@
+{
+  "seconds": 10,
+  "capture": 6,
+  "position": "-69720,3400,8400",
+  "heading": 0,
+  "first_person_body": true,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_PAUSE": "2:8",
+    "NVF_PLAY_TEST_SETTINGS": "2.5:tab:Code Mods,3:layout",
+    "NVF_PLAY_TEST_SHOTS": "6:{out}/tuning.png",
+    "NVF_PLAY_TEST_KEYS": "3.2:down:2.7"
+  },
+  "require": [
+    "VM native tuning loaded",
+    "VM claims acquired"
+  ],
+  "forbid": [
+    "unknown gameplay function",
+    "panicked"
+  ]
+}

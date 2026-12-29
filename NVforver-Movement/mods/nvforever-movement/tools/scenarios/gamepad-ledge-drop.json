@@ -1,0 +1,26 @@
+{
+  "seconds": 13,
+  "capture": 5,
+  "position": "-69474,3025,8400",
+  "heading": 180,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_KEYS": "1:pad-Left Stick Right:0.02,2:pad-Y:0.1,2.2:pad-Y:0.1,3.4:pad-LS:0.12",
+    "NVF_PLAY_TEST_CONSOLE": "7:VM_Status;7.2:close;10:VM_Disable;10.2:close",
+    "NVF_PLAY_TEST_SHOTS": "2.6:{out}/hang.png,4.5:{out}/dropped.png"
+  },
+  "require": [
+    "VM claims acquired",
+    "event=ledge-grab",
+    "event=ledge-drop",
+    "reason=disabled"
+  ],
+  "forbid": [
+    "unknown gameplay function",
+    "air impulse refused",
+    "shutdown cleanup error",
+    "safety-query-failed",
+    "climb-start",
+    "traversal-land"
+  ]
+}

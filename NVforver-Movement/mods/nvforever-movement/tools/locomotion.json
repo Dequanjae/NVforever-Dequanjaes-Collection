@@ -1,0 +1,17 @@
+{
+  "position": "-69720,3280,8400",
+  "heading": 180,
+  "seconds": 26,
+  "capture": 22,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_CONSOLE": "2:VM_Enable;2.2:close;23:VM_Disable;23.2:close",
+    "NVF_PLAY_TEST_MOVE": "4:1:0,7:1:1,11:1:0,15:1:0,19:0:0",
+    "NVF_PLAY_TEST_CONTROL": "6:jump,9:sneak,12:sneak,16:sneak,18:sneak",
+    "NVF_PLAY_TEST_KEYS": "13:q:0.1",
+    "NVF_PLAY_TEST_SHOTS": "5:{out}/running.png,6.3:{out}/jumping.png,10:{out}/crouching.png,13.2:{out}/dodging.png,16.2:{out}/sliding.png",
+    "NVF_PLAY_TEST_PHYS_TRACE": "0:0.5"
+  },
+  "require": ["VM ready disabled", "VM claims acquired", "state=air", "state=dodge", "state=slide", "VM claims released reason=disabled"],
+  "forbid": ["VM error", "air impulse refused"]
+}

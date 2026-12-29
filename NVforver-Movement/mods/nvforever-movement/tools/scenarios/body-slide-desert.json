@@ -1,0 +1,22 @@
+{
+  "seconds": 8,
+  "capture": 4.2,
+  "position": "-73000,5000,9000",
+  "heading": 0,
+  "pitch": -60,
+  "first_person_body": true,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_KEYS": "2:pad-Left Stick Up:3,3.5:pad-LS:0.1",
+    "NVF_PLAY_TEST_SHOTS": "3.6:{out}/start.png,3.8:{out}/mid.png,4:{out}/extended.png,4.5:{out}/exit.png",
+    "NVF_PLAY_TEST_CONSOLE": "6:VM_Status;6.2:close;6.5:player.IsWeaponOut;6.7:close"
+  },
+  "require": [
+    "VM body animation mode=Slide",
+    "slide-start"
+  ],
+  "forbid": [
+    "unknown gameplay function",
+    "panicked"
+  ]
+}

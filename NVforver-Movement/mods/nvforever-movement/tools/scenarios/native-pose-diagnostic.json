@@ -1,0 +1,23 @@
+{
+  "seconds": 5,
+  "capture": 2.2,
+  "position": "-69720,3400,8400",
+  "heading": 0,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_KEYS": "1:pad-Left Stick Up:0.05,2:pad-Y:0.12,3.5:pad-Y:0.12",
+    "NVF_PLAY_TEST_CONSOLE": "",
+    "NVF_PLAY_TEST_SHOTS": "2.3:{out}/during.png"
+  },
+  "require": [
+    "VM body animation mode=Vault"
+  ],
+  "forbid": [
+    "unknown gameplay function",
+    "air impulse refused",
+    "shutdown cleanup error",
+    "safety-query-failed"
+  ],
+  "first_person_body": true,
+  "pitch": -45
+}

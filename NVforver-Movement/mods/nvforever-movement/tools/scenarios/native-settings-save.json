@@ -1,0 +1,27 @@
+{
+  "seconds": 14,
+  "capture": 8,
+  "position": "-69720,3400,8400",
+  "heading": 0,
+  "first_person_body": true,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_PAUSE": "2:9",
+    "NVF_PLAY_TEST_SETTINGS": "2.5:tab:Code Mods,3:layout",
+    "NVF_PLAY_TEST_SHOTS": "7.7:{out}/edited.png",
+    "NVF_PLAY_TEST_KEYS": "3.2:down:2.7,7.2:enter:0.04",
+    "NVF_PLAY_TEST_PAUSE_MENU": "6.05:up,6.25:up,6.35:inspect,6.5:pick,6.7:backspace,6.9:type:2,7.1:pick,7.4:inspect",
+    "NVF_PLAY_TEST_MOVE": "10:1:0,11.5:0:0,12:0:0,13:0:0",
+    "NVF_PLAY_TEST_CONSOLE": "12.5:VM_Status;12.7:close"
+  },
+  "require": [
+    "VM native tuning loaded",
+    "VM claims acquired",
+    "settings changed key=ground_friction",
+    "ground_friction: 2.0"
+  ],
+  "forbid": [
+    "unknown gameplay function",
+    "panicked"
+  ]
+}

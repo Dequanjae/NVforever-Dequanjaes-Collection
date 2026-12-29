@@ -1,0 +1,7 @@
+target/
+release/
+mod.wasm
+.env
+*.log
+__pycache__/
+/scripts/

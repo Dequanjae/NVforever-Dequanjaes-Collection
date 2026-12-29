@@ -1,0 +1,14 @@
+{
+  "seconds": 16,
+  "capture": 8,
+  "position": "-69720,3280,8400",
+  "heading": 180,
+  "env": {
+    "NVF_PLAY_TEST_WAIT_READY": "1",
+    "NVF_PLAY_TEST_KEYS": "2:pad-Left Stick Up:3,3:pad-Y:0.15,6:pad-Left Stick Up:3.5,7.5:pad-LS:0.15,8.8:pad-LS:0.15",
+    "NVF_PLAY_TEST_CONSOLE": "11:VM_Status;11.2:close;13:VM_Disable;13.2:close;14:VM_Status;14.2:close",
+    "NVF_PLAY_TEST_SHOTS": "3.4:{out}/jump.png,7.8:{out}/slide.png,10:{out}/stopped.png"
+  },
+  "require": ["VM claims acquired", "VM frame=", "state=air", "state=slide", "reason=disabled", "wanted=false claimed=false"],
+  "forbid": ["air impulse refused", "unknown gameplay function", "safety-query-failed", "diagnostic cache error", "motion budget", "shutdown cleanup error"]
+}
