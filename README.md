@@ -7,7 +7,7 @@ Two NVForever 0.10.1 code mods in one repository:
 | [`NVforever-Delirium/`](NVforever-Delirium) | FNForever Delirium | `nvforever-delirium` | 0.8.0 | Experimental Delirium-powered NPC physical hit reactions (stock NVForever 0.10.1) |
 | [`NVforver-Movement/`](NVforver-Movement) | FNForever Movement | `nvforever-movement` | 0.4.0 | Quake-style movement, native jump/crouch/slide, procedural first-person poses |
 
-Each folder is a complete, unmodified copy of its original repository (all tracked files, vendored SDK crates, manifests, licenses and validation records), imported with `git subtree` so both commit histories are preserved.
+Each folder is a complete, unmodified copy of its original repository (all tracked files, vendored SDK crates, manifests, licenses and validation records), combined into one commit with both original commits as parents so both histories are preserved.
 
 ## Installing
 
